@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <link rel="shortcut icon" href="../../img/favicon.ico" />
+    <title>1. 开发环境安装 - RA6M5 Base</title>
+    <link rel="stylesheet" href="../../css/theme.css" />
+    <link rel="stylesheet" href="../../css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "1. \u5f00\u53d1\u73af\u5883\u5b89\u88c5";
+        var mkdocs_page_input_path = "1\\1.md";
+        var mkdocs_page_url = null;
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="../../js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/languages/yaml.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/languages/rust.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/languages/c.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/languages/python.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/languages/c++.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href="../.." class="icon icon-home"> RA6M5 Base
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="../../search.html" method="get">
+      <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" title="Type search term here" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul class="current">
+                <li class="toctree-l1 current"><a class="reference internal current" href="#">1. 开发环境安装</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#11-e2-studiokeil">1.1. e2 studio和Keil简介</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#12-e2-studio">1.2. 如何安装e2 studio开发环境</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#121-e2-studio">1.2.1. 获取e2 studio安装包</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#122-e2-studio">1.2.2. 安装e2 studio软件</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#123-e2-studio">1.2.3. 新建启动e2 studio快捷方式</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#13-keil">1.3. 如何安装Keil开发环境</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#131-keilrarasc">1.3.1. 获取Keil安装包、RA芯片包和RASC</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#132-keilrarasc">1.3.2. 安装Keil软件、RA芯片包和RASC</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#133-rasc">1.3.3. 新建启动RASC快捷方式</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#134-rasckeil">1.3.4. 将RASC集成到Keil</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#14-fsp">1.4. 如何更新开发环境的FSP库版本</a>
+    </li>
+    </ul>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../../about/">About</a>
+                </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../..">RA6M5 Base</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href="../.." class="icon icon-home" aria-label="Docs"></a></li>
+      <li class="breadcrumb-item active">1. 开发环境安装</li>
+    <li class="wy-breadcrumbs-aside">
+          <a href="blob/master/docs/1/1.md">Edit</a>
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h1 id="1-e2-studiokeil">1. 如何安装e2 studio/Keil开发环境</h1>
+<h2 id="11-e2-studiokeil">1.1. e2 studio和Keil简介</h2>
+<p>e2 studio （简称为 e2 或 e2s）是瑞萨电子的一款包含代码开发、构建和调试的开发工具。 e2 studio 基于开源Eclipse IDE和与之相关的C/C++开发工具（CDT）。 e2 studio 托管了瑞萨的FSP灵活配置软件包，这是一个用于支持瑞萨MCU开发的固件库。 通过使用FSP库，我们可以轻松配置和管理瑞萨MCU，从而轻松实现复杂的应用程序。</p>
+<p>Keil （也称为 Keil5、Keil MDK uVision5、MDK、MDK-ARM 等）是ARM官方的一款专为微控制器应用而设计的集成开发工具。 Keil 软件为基于 Cortex-M、Cortex-R0/R3/R4、ARM7、ARM9 处理器设备提供了一个完整的开发环境，功能强大，能够满足大多数的嵌入式应用。 我们在使用 Keil 软件开发瑞萨 RA MCU 时，为了方便配置芯片和生成FSP库代码， 需要配合 RA Smart Configurator (RASC) 软件一起使用。</p>
+<p>RA Smart Configurator （简称为 RASC）是一款桌面应用程序，可为用户提供与集成到 e2 studio 中的 FSP 配置器（Smart Configurator）相同的功能。 借助 RASC，使用第三方工具链和 IDE （比如 Keil、IAR、GCC）的开发人员可以像 e2 studio 的用户一样， 以相同的方式访问软件系统（BSP、HAL 驱动程序、中间件、RTOS）的项目设置和图形化配置、引脚分配和时钟设置等。</p>
+<h2 id="12-e2-studio">1.2. 如何安装e2 studio开发环境</h2>
+<h3 id="121-e2-studio">1.2.1. 获取e2 studio安装包</h3>
+<p><a href="https://www.renesas.cn/cn/zh/software-tool/e-studio">e2 studio</a> 的下载页面为：https://github.com/renesas/fsp/releases/。 我们可以找到在该页面的 Assets 栏下面发布的与 FSP 4.0.0 相关的软件工具， 其中就包含了 e2 studio 的安装程序，如下图。</p>
+<p><img alt="Alt text" src="../image.png" /></p>
+<p>例如：文件“setup_fsp_v4_0_0_e2s_v2022-07.exe”，其文件名表示安装程序包含的 FSP 库版本为 v4.0.0、e2s 版本为 v2022-07。</p>
+<div class="admonition 提示">
+<p class="admonition-title">提示</p>
+<p>e2 studio 软件的官方页面为：https://www.renesas.cn/cn/zh/software-tool/e-studio。 此页面下也包含了 e2s 最新版本的下载。</p>
+</div>
+<h3 id="122-e2-studio">1.2.2. 安装e2 studio软件</h3>
+<p>e2s 的安装步骤如下。 首先双击 e2s 安装包，并且等待安装程序准备完成后，会弹出一个安装界面，如下图所示。</p>
+<p><img alt="Alt text" src="../image-1.png" /></p>
+<p>点击选中“Quick Install”，然后单击“Next”。接着稍等片刻，得到如下图所示的界面。</p>
+<p><img alt="Alt text" src="../image-2.png" /></p>
+<p>继续单击“Next”，得到如下图所示的界面。 然后勾上“I accept the terms of the Software Agreements”之后，单击“Install”即可开始安装。</p>
+<p><img alt="Alt text" src="../image-3.png" /></p>
+<p>在 e2s 软件安装完成之后，会弹出如下界面，最后点“OK”即可完成安装。</p>
+<p><img alt="Alt text" src="../image-4.png" /></p>
+<h3 id="123-e2-studio">1.2.3. 新建启动e2 studio快捷方式</h3>
+<p>在安装路径下可以找到 e2 studio 的启动程序，如下图所示。 建议单击右键发送 e2 studio 启动程序的快捷方式到桌面上， 方便下一次可以直接在电脑桌面上双击图标来快速打开 e2 studio。</p>
+<p><img alt="Alt text" src="../image-5.png" /></p>
+<div class="admonition 提示">
+<p class="admonition-title">提示</p>
+<p><strong>关于 e2 studio 的软件汉化</strong>： e2s 安装完成后的软件界面默认是英文的，如果需要中文界面，则需要下载安装汉化语言包进行汉化。 语言包可以从 Eclipse 的网站（<a href="https://www.eclipse.org/babel/downloads.php">https://www.eclipse.org/babel/downloads.php</a>）上下载下来，进行手动安装； 还有另一种安装语言包方法是在线安装，即不需要手动下载和安装，相对来说比较方便。 汉化的具体步骤请读者以“Eclipse配置国内镜像源”和“Eclipse汉化”这两个关键词进行搜索，这里不再赘述。</p>
+</div>
+<h2 id="13-keil">1.3. 如何安装Keil开发环境</h2>
+<div class="admonition 提示">
+<p class="admonition-title">提示</p>
+<p>本小节内容所涉及的 Keil 软件只供教学使用，不得用于商业用途。个人或公司因商业用途导致的法律责任，后果需自行负责。</p>
+</div>
+<h3 id="131-keilrarasc">1.3.1. 获取Keil安装包、RA芯片包和RASC</h3>
+<p>Keil（<a href="https://www.keil.com/download/product/">MDK-ARM</a>） 的下载页面为： <a href="https://www.keil.com/download/product/">https://www.keil.com/download/product/</a>。</p>
+<p>使用 Keil 软件开发瑞萨 RA MCU 还需要 RA 芯片包以及 RASC 软件，它们和 e2s 一样都可以在同一个下载页面获得。</p>
+<p><a href="https://github.com/renesas/fsp/releases">Renesas Advanced Smart Configurator (RASC)</a> 的下载页面为：<a href="https://github.com/renesas/fsp/releases">https://github.com/renesas/fsp/releases</a>。 在该页面下可以找到 RASC 的安装程序，还有 RA 芯片包。</p>
+<p>例如：</p>
+<ul>
+<li>
+<p>“setup_fsp_v4_0_0_rasc_v2022-07.exe”，其文件名表示安装程序包含的 FSP 库版本为 v4.0.0、RASC 版本为 v2022-07。</p>
+</li>
+<li>
+<p>“MDK_Device_Packs_v4.0.0.zip” 该压缩包解压之后得到文件“Renesas.RA_DFP.4.0.0.pack”， 即对应 FSP 4.0.0 版本的 RA 芯片包（适用于 Keil 软件）。</p>
+</li>
+</ul>
+<div class="admonition 提示">
+<p class="admonition-title">提示</p>
+<ul>
+<li>注意：建议下载安装 Keil v5.30 以上的版本，因为版本过低可能导致后续的步骤提示“无法安装RA芯片包”的错误。 若安装RA芯片包时遇到此错误提示安装失败，请尝试重新安装较新版本的 Keil 软件之后，再重新安装RA芯片包。</li>
+<li>上述软件也可直接从野火提供的开发板配套资料中获取。</li>
+</ul>
+</div>
+<h3 id="132-keilrarasc">1.3.2. 安装Keil软件、RA芯片包和RASC</h3>
+<p>Keil 软件和 RA 芯片包的安装只需双击它们的安装包然后根据提示进行安装即可，非常简单，在此不再赘述。 需要注意的是，需要先安装好 Keil 软件，然后再安装 RA 芯片包，因为这里的“芯片包”是作为 Keil 软件的一种组件而存在的。</p>
+<p>RASC 的安装步骤如下。</p>
+<p>首先双击 RASC 安装包，并且等待安装程序准备完成后，会弹出一个安装界面，如下图所示。</p>
+<p><img alt="Alt text" src="../image-6.png" /></p>
+<p>继续单击“Next”，得到如下图所示的界面。 然后勾上“I accept the terms of the Software Agreements”之后，单击“Install”即可开始安装。</p>
+<p><img alt="Alt text" src="../image-7.png" /></p>
+<p>在 RASC 软件安装完成之后，会弹出如下界面，最后点“OK”即可完成安装。</p>
+<p><img alt="Alt text" src="../image-8.png" /></p>
+<h3 id="133-rasc">1.3.3. 新建启动RASC快捷方式</h3>
+<p>在安装路径下可以找到 RASC 的启动程序，如下图所示。 建议单击右键发送 RASC 启动程序的快捷方式到桌面上， 方便下一次直接在电脑桌面上双击图标快速打开 RASC。</p>
+<p><img alt="Alt text" src="../image-9.png" /></p>
+<div class="admonition 提示">
+<p class="admonition-title">提示</p>
+<p>当 RASC 软件安装完成之后，还需要将 RASC 软件集成到 Keil 软件上面，方便使用。</p>
+</div>
+<h3 id="134-rasckeil">1.3.4. 将RASC集成到Keil</h3>
+<p>本小节参考文档《RA Smart Configurator Quick Start Guide》， 该文档为安装RASC软件附带，可以从软件安装路径中找到：</p>
+<p><code>“C:/Renesas/RA/sc_v2022-07_fsp_v4.0.0/eclipse/rasc_quick_start.html”</code></p>
+<p>将 RASC 集成到 Keil 的具体步骤如下。</p>
+<p>首先打开 Keil 软件，在菜单栏依次点击：“Tools”→“Customize Tools Menu”。</p>
+<p><img alt="Alt text" src="../image-10.png" /></p>
+<p>将弹出如下图所示的定制工具菜单的界面。</p>
+<p><img alt="Alt text" src="../image-11.png" /></p>
+<p>在“Menu Content”窗口中新建一个菜单项 “RA Smart Configurator”， 然后在“Command”一栏中输入 RASC 程序的路径，在“Initial Folder”一栏中输入 “$P”， 在“Arguments”一栏中输入：</p>
+<p><code>--device $D --compiler ARMv6 configuration.xml</code></p>
+<p>如下图所示。</p>
+<p><img alt="Alt text" src="../image-12.png" /></p>
+<p>同理，在“Menu Content”窗口中再次新建一个菜单项 “Device Partition Manager”， 然后在“Command”一栏中输入 RASC 程序的路径，在“Initial Folder”一栏中输入 “$P”， 在“Arguments”一栏中输入：</p>
+<p><code>-application com.renesas.cdt.ddsc.dpm.ui.dpmapplication configuration.xml "$L%L"</code></p>
+<p>最后再点击“OK”即可。</p>
+<p><img alt="Alt text" src="../image-13.png" /></p>
+<p>再次点开 Keil 软件菜单栏的“Tools”，我们可以看到 “RA Smart Configurator” 和 “Device Partition Manager” 这两个菜单项已经被加入到 Tools 栏上面了。</p>
+<p><img alt="Alt text" src="../image-14.png" /></p>
+<h2 id="14-fsp">1.4. 如何更新开发环境的FSP库版本</h2>
+<p>更新 e2s 和 Keil/RASC 这两种开发环境的 FSP 库版本很简单，读者可以根据以下方式来进行更新。</p>
+<p>首先打开 FSP 的发布页面（<a href="https://github.com/renesas/fsp/releases">https://github.com/renesas/fsp/releases</a>）， 在这个网页下面定位到所需的 FSP 发布版本，以 FSP 4.0.0 版本为例， 在 Assets 栏下面发布了与 FSP 4.0.0 相关的工具软件，如下图所示。</p>
+<p><img alt="Alt text" src="../image-15.png" /></p>
+<p><strong>对于 e2s 开发环境：</strong></p>
+<p>在 FSP 发布页面下载适用于 e2s 软件的 FSP 安装包， 比如“FSP_Packs_v4.0.0.exe”，它是 FSP v4.0.0 版本的 FSP 库安装包， 下载到本地之后双击该安装包根据提示进行安装即可。</p>
+<p><strong>对于 Keil/RASC 开发环境：</strong></p>
+<p>也是在 FSP 发布页面，需要下载适用于 Keil MDK 的芯片包， 比如“MDK_Device_Packs_v4.0.0.zip”，它包含 FSP v4.0.0 版本的芯片包； 同时还需要下载对应 FSP 版本 RASC 安装包，比如“setup_fsp_v4_0_0_rasc_v2022-07.exe”， 它是包含的 FSP v4.0.0 版本的 RASC 软件安装程序。 将相同 FSP 版本的芯片包和 RASC 安装程序都下载到本地之后分别双击打开根据提示进行安装即可。</p>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
+        <a href="../../about/" class="btn btn-neutral float-right" title="About">Next <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+    
+    
+      <span><a href="../../about/" style="color: #fcfcfc">Next &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="../../js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = "../..";</script>
+    <script src="../../js/theme_extra.js"></script>
+    <script src="../../js/theme.js"></script>
+      <script src="../../search/main.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>
